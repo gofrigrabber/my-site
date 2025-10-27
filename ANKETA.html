@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Анкета</title>
+<style>
+div{
+margin-top: 10px;
+background-color: aqua; 
+}
+fieldset{
+width: fit-content;
+background-color: aqua;
+}
+legend{
+color: blue;
+}
+</style>
+</head>
+<body>
+<form>
+<fieldset>
+<legend> Логин и пароль</legend>
+<div>
+<label for="name">Имя</label>
+<input type="text" id="name" placeholder="Введите имя">
+</div>
+<div>
+    <label for="surname">Фамилия</label>
+    <input type="text" id="name" placeholder="Введите фамилию">
+    </div>
+    <div>
+        <label for="forname">Отчество</label>
+        <input type="text" id="name" placeholder="Введите отчество">
+        </div>
+        <div>
+<label for="number">Укажите возраст</label>
+<input type="number" id="number" min="0" max="100" value="0" >
+</div>
+<div>
+<label for="email">E-mail</label>
+<input type="email" id="email" placeholder="Введите email">
+</div>
+<div>
+<label for="password">Пароль</label>
+<input type="password" id="password" placeholder="Введите пароль">
+</div>
+<div>
+    <label for="date1">Дата рождения</label>
+    <input type="date" id="date1">
+    </div>
+    <div>
+        <label for="color1">Выберите любимый цвет</label>
+        <input type="color" id="color1">
+        </div>
+        <p>Выберите любимого домашнего питомца</p>
+<select name="" id="">
+<optgroup label="Pets">
+<option value="dog" >Собака</option>
+<option value="cat" >Кошка</option>
+<option value="fish">Хомяк</option>
+</optgroup>
+</select>
+</fieldset>
+<br>
+<fieldset>
+    <legend>Radiobutton</legend>
+    <h4>Укажите пол</h4>
+    <div>
+    <label for="radio_1" >Мужской</label>
+    <input type="radio" id="radio_1" name="question_1" checked>
+    </div>
+    <div>
+    <label for="radio_1">Женский</label>
+    <input type="radio" id="radio_1" name="question_1">
+    </div>
+    <div>
+    <label for="radio_1">Не указывать</label>
+    <input type="radio" id="radio_1" name="question_1">
+    </div>
+    </fieldset>
+    <br>
+<fieldset>
+<legend>CHECKBOX</legend>
+<h4>Выберите любимое время года</h4>
+<div>
+<label for="checkbox_1">Зима</label>
+<input type="checkbox" id="checkbox_1">
+</div>
+<div>
+<label for="checkbox_2">Весна</label>
+<input type="checkbox" id="checkbox_2">
+</div>
+<div>
+    <label for="checkbox_3">Лето</label>
+    <input type="checkbox" id="checkbox_3">
+    </div>
+    <div>
+        <label for="checkbox_4">Осень</label>
+        <input type="checkbox" id="checkbox_4">
+        </div>
+</fieldset>
+<br>
+<fieldset>
+<div>
+<label for="id">Имя</label>
+<input type="text" id="id" name="id">
+</div>
+<div>
+<label for="id_2">Фамилия</label>
+<input type="text" id="id_2" name="id_2">
+</div>
+<div>
+<label for="area">Комментарий</label>
+<textarea id="area" rows="5" cols="30">
+</textarea>
+</div>
+<br>
+<input type="reset" value="Очистить">
+</fieldset>
+<br>
+</body>
+</html>
